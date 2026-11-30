@@ -151,3 +151,8 @@ on the real hosted app. A local bundle or CI pass is not evidence of deployment.
 
 [Documentation index](docs/README.md) · [Models](docs/MODELS.md) ·
 [Results](docs/RESULTS.md) · [Research runbook](docs/RUNBOOK.md)
+
+
+## Completed-coursework retention
+
+This degree project was cleaned on 30 November 2026. The public demo and all 51 final models are retained; intermediate research payloads require the offline archive. See [CLEANUP.md](CLEANUP.md) for the exact retention boundary and recovery notes.
